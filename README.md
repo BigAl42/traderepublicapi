@@ -8,6 +8,8 @@ Login uses the current **web app** flow: phone + PIN, then confirm the push in t
 
 Hermes / MCP adapter (read-first, watchlist writes optional): [tr-adapter/README.md](tr-adapter/README.md) · [Hermes ops](tr-adapter/HERMES.md)
 
+Harness (Strategy B): run `apm install` in this repo; keep credentials in local `examples/environment.py` / `tr_cookies.txt` only — never commit secrets.
+
 ## Install
 
 ```bash
