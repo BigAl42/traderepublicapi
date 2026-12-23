@@ -1,64 +1,120 @@
-lockfile_version: '1'
-generated_at: '2026-12-07T08:59:46.414116+00:00'
-apm_version: 0.29.0
+lockfile_version: '4'
+generated_at: '2026-12-23T17:42:25.469761+00:00'
+apm_version: 1.0.0
+manifest_targets:
+- cursor
 dependencies:
 - repo_url: bigal42/development-harness
   materialization_repo_url: BigAl42/development-harness
   name: development-harness
   host: github.com
-  resolved_commit: 32b3e6f3fb14fe14542e4deaca54ebd8b3980f09
-  resolved_ref: v0.10.0
-  version: 0.10.0
+  resolved_commit: 806b0000274a710ea507e99440474c633d69444c
+  resolved_ref: v0.12.1
+  version: 0.12.1
   package_type: apm_package
   deployed_files:
   - .agents/skills/accessibility-auditing
+  - .agents/skills/accessibility-auditing/LICENSE
   - .agents/skills/accessibility-auditing/SKILL.md
   - .agents/skills/api-smoke-testing
+  - .agents/skills/api-smoke-testing/LICENSE
   - .agents/skills/api-smoke-testing/SKILL.md
   - .agents/skills/auditing-security
+  - .agents/skills/auditing-security/LICENSE
   - .agents/skills/auditing-security/SKILL.md
+  - .agents/skills/auditing-security/references/post-quantum-readiness.md
   - .agents/skills/authoring-design-md
+  - .agents/skills/authoring-design-md/LICENSE
   - .agents/skills/authoring-design-md/SKILL.md
+  - .agents/skills/authoring-design-md/references/design-md-application.md
   - .agents/skills/authoring-project-rules
+  - .agents/skills/authoring-project-rules/LICENSE
   - .agents/skills/authoring-project-rules/SKILL.md
+  - .agents/skills/authoring-project-rules/references/authoring-project-rules.md
+  - .agents/skills/authoring-project-rules/references/consumer-integration.md
   - .agents/skills/auto-type-checking
+  - .agents/skills/auto-type-checking/LICENSE
   - .agents/skills/auto-type-checking/SKILL.md
   - .agents/skills/building-skills-from-patterns
+  - .agents/skills/building-skills-from-patterns/LICENSE
   - .agents/skills/building-skills-from-patterns/SKILL.md
+  - .agents/skills/building-skills-from-patterns/references/consumer-harness-policy.md
   - .agents/skills/capturing-okf-baseline
+  - .agents/skills/capturing-okf-baseline/LICENSE
   - .agents/skills/capturing-okf-baseline/SKILL.md
+  - .agents/skills/capturing-okf-baseline/references/okf-bundle-operations.md
   - .agents/skills/creating-pr
+  - .agents/skills/creating-pr/LICENSE
   - .agents/skills/creating-pr/SKILL.md
+  - .agents/skills/evaluating-harness-behavior
+  - .agents/skills/evaluating-harness-behavior/LICENSE
+  - .agents/skills/evaluating-harness-behavior/SKILL.md
+  - .agents/skills/evaluating-harness-behavior/references/evals-readme.md
+  - .agents/skills/evaluating-harness-behavior/references/evaluating-harness-behavior.md
+  - .agents/skills/evaluating-harness-behavior/references/harness-evaluation.md
   - .agents/skills/grinding-until-pass
+  - .agents/skills/grinding-until-pass/LICENSE
   - .agents/skills/grinding-until-pass/SKILL.md
   - .agents/skills/harness-rules
+  - .agents/skills/harness-rules/LICENSE
   - .agents/skills/harness-rules/SKILL.md
+  - .agents/skills/harness-rules/references/agent-engineering-skills.md
+  - .agents/skills/harness-rules/references/consumer-integration.md
+  - .agents/skills/harness-rules/references/english-language.md
+  - .agents/skills/harness-rules/references/harness-deployment.md
+  - .agents/skills/harness-rules/references/harness-rules-model.md
+  - .agents/skills/harness-rules/references/okf-bundle-operations.md
   - .agents/skills/harness2-improvement-proposal
+  - .agents/skills/harness2-improvement-proposal/LICENSE
   - .agents/skills/harness2-improvement-proposal/SKILL.md
+  - .agents/skills/harness2-improvement-proposal/references/harness-rules-model.md
+  - .agents/skills/harness2-improvement-proposal/references/harness2-improvement-loop.md
+  - .agents/skills/harness2-improvement-proposal/references/harness2-improvement-proposal.md
   - .agents/skills/integrating-development-harness
+  - .agents/skills/integrating-development-harness/LICENSE
   - .agents/skills/integrating-development-harness/SKILL.md
+  - .agents/skills/integrating-development-harness/references/agents-directory-layout.md
+  - .agents/skills/integrating-development-harness/references/consumer-harness-policy.md
+  - .agents/skills/integrating-development-harness/references/consumer-integration.md
+  - .agents/skills/integrating-development-harness/references/harness-deployment.md
   - .agents/skills/maintaining-living-project-summary
+  - .agents/skills/maintaining-living-project-summary/LICENSE
   - .agents/skills/maintaining-living-project-summary/SKILL.md
+  - .agents/skills/maintaining-living-project-summary/references/living-project-summary.md
   - .agents/skills/parallel-code-review
+  - .agents/skills/parallel-code-review/LICENSE
   - .agents/skills/parallel-code-review/SKILL.md
   - .agents/skills/responsive-testing
+  - .agents/skills/responsive-testing/LICENSE
   - .agents/skills/responsive-testing/SKILL.md
   - .agents/skills/reviewing-code
+  - .agents/skills/reviewing-code/LICENSE
   - .agents/skills/reviewing-code/SKILL.md
   - .agents/skills/suggesting-skills
+  - .agents/skills/suggesting-skills/LICENSE
   - .agents/skills/suggesting-skills/SKILL.md
+  - .agents/skills/suggesting-skills/references/agent-engineering-skills.md
   - .agents/skills/systematic-debugging
+  - .agents/skills/systematic-debugging/LICENSE
   - .agents/skills/systematic-debugging/SKILL.md
   - .agents/skills/updating-okf-knowledge
+  - .agents/skills/updating-okf-knowledge/LICENSE
   - .agents/skills/updating-okf-knowledge/SKILL.md
+  - .agents/skills/updating-okf-knowledge/references/okf-bundle-operations.md
   - .agents/skills/validating-okf-bundle
+  - .agents/skills/validating-okf-bundle/LICENSE
   - .agents/skills/validating-okf-bundle/SKILL.md
+  - .agents/skills/validating-okf-bundle/references/okf-bundle-operations.md
   - .agents/skills/verifying-in-browser
+  - .agents/skills/verifying-in-browser/LICENSE
   - .agents/skills/verifying-in-browser/SKILL.md
   - .agents/skills/writing-commit-messages
+  - .agents/skills/writing-commit-messages/LICENSE
   - .agents/skills/writing-commit-messages/SKILL.md
   - .agents/skills/writing-tests
+  - .agents/skills/writing-tests/LICENSE
   - .agents/skills/writing-tests/SKILL.md
+  - .cursor/rules/agent-principles.mdc
   - .cursor/rules/authoring-project-rules.mdc
   - .cursor/rules/cli-agent-friendly.mdc
   - .cursor/rules/coding-principles.mdc
@@ -83,55 +139,192 @@ dependencies:
   - .cursor/rules/view-navigation-and-drilldowns.mdc
   - .cursor/rules/web-push-privacy.mdc
   deployed_file_hashes:
+    .agents/skills/accessibility-auditing/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/accessibility-auditing/SKILL.md: sha256:293b2ea0156abcf2b1a0730d2dab164fd115f3cf0f238ed9df0c6a8531963075
+    .agents/skills/api-smoke-testing/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/api-smoke-testing/SKILL.md: sha256:50511205a92a957c175bc13198eaf98c19a4936a0f0cec7c28286722a0f429e7
-    .agents/skills/auditing-security/SKILL.md: sha256:9dbc31c6cae8fc9a99ee82429da50f76e2e0d397f866af72c1a3bf76099a873f
-    .agents/skills/authoring-design-md/SKILL.md: sha256:e6f555d2ecc034c6b4b66ab2e59f30006370cc1b7bdd3a72202387ef6dae531d
-    .agents/skills/authoring-project-rules/SKILL.md: sha256:bfa8e40b2763fe8a40c7e295ec505998d1315fcf9729f3ea5237b20de1b4d628
+    .agents/skills/auditing-security/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/auditing-security/SKILL.md: sha256:9e906f68e417569a08f44bdee7fd05bad2e666ad62daf5c29ccc9192fb49f915
+    .agents/skills/auditing-security/references/post-quantum-readiness.md: sha256:4c3699b4cd858cd717e1fbd08f5e65f455f3cb78a2f22c45bafd671917aa1dfc
+    .agents/skills/authoring-design-md/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/authoring-design-md/SKILL.md: sha256:51f705fa8d6db588c32dfba6e4c3ba779cffee21ef6f13deaf25930724b4f933
+    .agents/skills/authoring-design-md/references/design-md-application.md: sha256:b4f27b73067edfd254dd2a3eb55a3763b37fa8b64dc98855fd73677323a83907
+    .agents/skills/authoring-project-rules/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/authoring-project-rules/SKILL.md: sha256:f90412a23b5c1abc142ea43cc10decf00c4ebf37ecd5e68146ab43e9314623ce
+    .agents/skills/authoring-project-rules/references/authoring-project-rules.md: sha256:537e17c5b49fc1cf820edb9fd43704e806886f772218da5c68b1765e97bca3c7
+    .agents/skills/authoring-project-rules/references/consumer-integration.md: sha256:8b4612a032f493d6aba2e5e39fd926efe2ee577598d7eaa96e03f3bb931f0314
+    .agents/skills/auto-type-checking/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/auto-type-checking/SKILL.md: sha256:65d9f3561ff17651190c79b160d4496a8892fb869528e86113cee8e78fb1bfd4
-    .agents/skills/building-skills-from-patterns/SKILL.md: sha256:61ea3ab29547c5001478d031c57dfc92836cdd24a25326c57ff287740f174c1b
-    .agents/skills/capturing-okf-baseline/SKILL.md: sha256:0c08383461d047b267fb30351d5ca9ad10fff4501b4ae87e595ed8a23542abd8
+    .agents/skills/building-skills-from-patterns/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/building-skills-from-patterns/SKILL.md: sha256:8fc8d33d03c79ba629ba1fe50b7202051ff02bba7c18093ec75b856a82273296
+    .agents/skills/building-skills-from-patterns/references/consumer-harness-policy.md: sha256:422d15549c0a3083bb4c2cf861ca7f8bdb14b55e709a216421a57a9258a21ba2
+    .agents/skills/capturing-okf-baseline/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/capturing-okf-baseline/SKILL.md: sha256:62e83b23641dce7ec82ced49616e84e43f4fc857c5a415549ccf617e47a8ef5c
+    .agents/skills/capturing-okf-baseline/references/okf-bundle-operations.md: sha256:44ab4e283546dbcdf95ac7bad30a0e5c4ba42132924e032c83681b06b9fbd358
+    .agents/skills/creating-pr/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/creating-pr/SKILL.md: sha256:29c42dfef5c25566f49847c62e6c9838369ff4e03e2ec84bd546a5fea35be9c9
+    .agents/skills/evaluating-harness-behavior/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/evaluating-harness-behavior/SKILL.md: sha256:c1209a31042f949c8d2a911d3149078c4534d56fbd92f3a353dbf0be8209734c
+    .agents/skills/evaluating-harness-behavior/references/evals-readme.md: sha256:9f259fe52b55602b4bb58f394e69f3c8faa0d06b5f9d1abae1b97d974c801162
+    .agents/skills/evaluating-harness-behavior/references/evaluating-harness-behavior.md: sha256:069e9d802ff41cb297b5f284cd03b8f19052e75329addd1c5ce5a54ca3bfbf6d
+    .agents/skills/evaluating-harness-behavior/references/harness-evaluation.md: sha256:2def6e49dbfbd5d520c156411559d4bfeda37158eda8d04cdd048e60878eaab7
+    .agents/skills/grinding-until-pass/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/grinding-until-pass/SKILL.md: sha256:03ae35f6dc0353f8547a90a8574b0e528abe86a3558eeb3985cd32c89a72e7d1
-    .agents/skills/harness-rules/SKILL.md: sha256:938ee62500c23be4e02f22e33c59526ba898080968434e7b1c9c7cb109d30415
-    .agents/skills/harness2-improvement-proposal/SKILL.md: sha256:3307b69518e5be7b287bfb289b4e543858125ccfdb53447dbb8df8b4e000d910
-    .agents/skills/integrating-development-harness/SKILL.md: sha256:149375c3b5bc6cc5d3d2e9ecde435a66a66a2741374590489dcae8a37346be3d
-    .agents/skills/maintaining-living-project-summary/SKILL.md: sha256:e4f35b6f1845cf56681e62156345bb84ec72ba1a3925f59204bcaadf40b7d9b2
+    .agents/skills/harness-rules/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/harness-rules/SKILL.md: sha256:60c908da3cf935436db2dd4ef2bed790a7c6983864cfa5505ab2653e1ecfa9b0
+    .agents/skills/harness-rules/references/agent-engineering-skills.md: sha256:2245df943a5eea7ad57e3d35c61e2d6fd25c94a31a9aa2b0cd54134888d8a59e
+    .agents/skills/harness-rules/references/consumer-integration.md: sha256:8b4612a032f493d6aba2e5e39fd926efe2ee577598d7eaa96e03f3bb931f0314
+    .agents/skills/harness-rules/references/english-language.md: sha256:e2711de285ff960c012429f8ac652848ae9cea8626bb94013411c905bb2c339e
+    .agents/skills/harness-rules/references/harness-deployment.md: sha256:77c39fa7c0daec8e16ce76065fb4fd26e1cb4a209916b05135c8f7382bbf385e
+    .agents/skills/harness-rules/references/harness-rules-model.md: sha256:1e08d092d5c6bc172af54eef163045cb48a7926f822d587936dfe9918439c21d
+    .agents/skills/harness-rules/references/okf-bundle-operations.md: sha256:44ab4e283546dbcdf95ac7bad30a0e5c4ba42132924e032c83681b06b9fbd358
+    .agents/skills/harness2-improvement-proposal/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/harness2-improvement-proposal/SKILL.md: sha256:e34e4c63358cb896506621194c7467c148195d6c8d144f81930d4e91c3948a20
+    .agents/skills/harness2-improvement-proposal/references/harness-rules-model.md: sha256:1e08d092d5c6bc172af54eef163045cb48a7926f822d587936dfe9918439c21d
+    .agents/skills/harness2-improvement-proposal/references/harness2-improvement-loop.md: sha256:2c9756d3fe50b6b25832490d751798c273ea833cec5f5fa53e044578ed66d240
+    .agents/skills/harness2-improvement-proposal/references/harness2-improvement-proposal.md: sha256:896ca72b238503fcb21b47ab896447ca1109ebd1ed5b2d94bb6e49df08b3d8ad
+    .agents/skills/integrating-development-harness/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/integrating-development-harness/SKILL.md: sha256:02c24cc5ba96dc9cd9d1089007722e3d3e18efc69b2b79ac5734df8cf2bc8dc0
+    .agents/skills/integrating-development-harness/references/agents-directory-layout.md: sha256:5fb6e78df44b1b7b6aab15cbdacca541857e678db51f0e567cb36d9fc22165f0
+    .agents/skills/integrating-development-harness/references/consumer-harness-policy.md: sha256:422d15549c0a3083bb4c2cf861ca7f8bdb14b55e709a216421a57a9258a21ba2
+    .agents/skills/integrating-development-harness/references/consumer-integration.md: sha256:8b4612a032f493d6aba2e5e39fd926efe2ee577598d7eaa96e03f3bb931f0314
+    .agents/skills/integrating-development-harness/references/harness-deployment.md: sha256:77c39fa7c0daec8e16ce76065fb4fd26e1cb4a209916b05135c8f7382bbf385e
+    .agents/skills/maintaining-living-project-summary/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/maintaining-living-project-summary/SKILL.md: sha256:b618bece64de89d67241153457af81a431454e2de9748d56e23fe036b76178b6
+    .agents/skills/maintaining-living-project-summary/references/living-project-summary.md: sha256:46c6fcfbf504b8d8ebffa0b7a2cab1847bafd49c15c699af361e5d19c6517521
+    .agents/skills/parallel-code-review/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/parallel-code-review/SKILL.md: sha256:f6702378872b58f35ab9146194263a165dba9f7e0528657c46045f9401380d07
+    .agents/skills/responsive-testing/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/responsive-testing/SKILL.md: sha256:430c5ca0a991cc4ca4eba493d41f137546b6c5589d355e8b46d58a6fef8e0902
+    .agents/skills/reviewing-code/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/reviewing-code/SKILL.md: sha256:ada79d2ffe7657f293efb2a02d54bf35820015fc48fd1fc4ffac4962d3d4711b
-    .agents/skills/suggesting-skills/SKILL.md: sha256:e7fdbf482fe1ec0def0f75f81ea153d65be40c960268c4cb0a8da396c91d99a9
+    .agents/skills/suggesting-skills/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/suggesting-skills/SKILL.md: sha256:563a03ff92ed4bb3fcfc7e801c26b0cbcd7169c63535b1edf0c00150acfb39f2
+    .agents/skills/suggesting-skills/references/agent-engineering-skills.md: sha256:2245df943a5eea7ad57e3d35c61e2d6fd25c94a31a9aa2b0cd54134888d8a59e
+    .agents/skills/systematic-debugging/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/systematic-debugging/SKILL.md: sha256:6d92b01adaf1e61c97ca209e73d47c97861be2710a3566600e6f2a577022c0f6
-    .agents/skills/updating-okf-knowledge/SKILL.md: sha256:ef96888cda092e0204b71a4b9a3e212ab9c3065a95ba06e2f465921b91b0095b
-    .agents/skills/validating-okf-bundle/SKILL.md: sha256:607d643ad3549aed7fad47628d2fce794608814d40b5e81dee4c234f30b8e45b
+    .agents/skills/updating-okf-knowledge/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/updating-okf-knowledge/SKILL.md: sha256:127cbdff294379ad9b2598246e5da246abdd3c688388d2f924f7ec22aea8bb63
+    .agents/skills/updating-okf-knowledge/references/okf-bundle-operations.md: sha256:44ab4e283546dbcdf95ac7bad30a0e5c4ba42132924e032c83681b06b9fbd358
+    .agents/skills/validating-okf-bundle/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+    .agents/skills/validating-okf-bundle/SKILL.md: sha256:4860a417eba80badbff2fb7ef2ae70bc5937bcf79e3396c147311cfa272a32aa
+    .agents/skills/validating-okf-bundle/references/okf-bundle-operations.md: sha256:44ab4e283546dbcdf95ac7bad30a0e5c4ba42132924e032c83681b06b9fbd358
+    .agents/skills/verifying-in-browser/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/verifying-in-browser/SKILL.md: sha256:8b92f36f99eb2f554057790b3248226d48fa3dbbf9bc408c9398c9bbb6b84358
+    .agents/skills/writing-commit-messages/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/writing-commit-messages/SKILL.md: sha256:f7958a1e09fa98def9e1ad2f4b591f4917dd3d5dae6f7c2a5faa93c41f2f2290
+    .agents/skills/writing-tests/LICENSE: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
     .agents/skills/writing-tests/SKILL.md: sha256:b9312668ed4ebd686553e3adb5426c05aa9580228e430631e6005c466fa10c70
-    .cursor/rules/authoring-project-rules.mdc: sha256:44ce27a0e0a4aea4770eea569760d41a5fba0d0ecb089685a1f4265507eaba19
-    .cursor/rules/cli-agent-friendly.mdc: sha256:71e4db00ce35c7bc64a1fff235d60586167e29e00b24c755bb901482728fc430
-    .cursor/rules/coding-principles.mdc: sha256:aab4366e95e455f1613406a3ea8a473d8d8a766ed7dbf5c55043b3262976401b
-    .cursor/rules/communication.mdc: sha256:74918c491fb7821835eaa6564bf858c05a5b1b72564e3c03ce0080c5ea84aed2
-    .cursor/rules/consumer-integration.mdc: sha256:28fc9abbc10ae4cdc2fed439d2acbdfb7f49403c5c70492a9e1c71dc14c1f681
-    .cursor/rules/context-reasoning.mdc: sha256:046ff66aee22e08591b40af154fc9b624517dde962339cda3355e021b2bb6cf0
-    .cursor/rules/design-md-application.mdc: sha256:86f7d34df2f1445b17f71c17835800bc498be4cd3cbf6df198e9f82cd9c3e72a
-    .cursor/rules/design-md.mdc: sha256:70d88521efb6907add7f3051472d9beda3c34df82aaa4fec49c85d25339a4014
-    .cursor/rules/domain-logic-first.mdc: sha256:08a8f70f92935cbdedaafed20c5f17c926ac21dae763ce292738a445a8f66785
-    .cursor/rules/english-language.mdc: sha256:bac917f3fe53afdfed56004a4d288f732cb5a1b448c62c240c40fdb6850a1391
-    .cursor/rules/instruction-following.mdc: sha256:0e0d655befbb86708ebda03ddd45cec50b63f7478ce49f06fb29a03327ed3771
-    .cursor/rules/integration-path-verification.mdc: sha256:6b50d4b9fe21f1ba219d32f3a98bf24554424caef1fe5fc8099deed67b8236eb
-    .cursor/rules/interactive-crud-completeness.mdc: sha256:27d244f5788ffa9fc53a280758bc64762e495e15c26c6447f40184bf0d5007cd
-    .cursor/rules/list-catalog-ux.mdc: sha256:7ff9c24e2ef3afb22013feb8c0111e9629b24c2c41cf67ca04dac0f438970496
-    .cursor/rules/mobile-web-shell.mdc: sha256:dcb38b47ecae567b599aa0a071bba29891e286d5f7c995cc8706495f7f41a940
-    .cursor/rules/okf-knowledge-workflow.mdc: sha256:2d10e17a88bd33e2896568b1427d07735439388c85aad3bc0606960dc0edd6a0
-    .cursor/rules/okf-v0.2-application.mdc: sha256:8f54afdf3a0b6ee8242299ab39f1d947b711a8547f60c220fb7d40118fabeed0
-    .cursor/rules/quality-gates.mdc: sha256:6f0507a05a27961ce36401d69218140a1919777056c5ea186c160c7a262be6a1
-    .cursor/rules/secrets-and-crypto-hygiene.mdc: sha256:dd8b8d778c1645d5805af24ba61f48813ad6c4e9b3c7f28f63f23de4090788e2
-    .cursor/rules/sharing-privacy.mdc: sha256:82219e294a6d6a0ebda189e32845547f7f9271c68dd10b16a32a0d1135b01aa1
-    .cursor/rules/user-action-feedback.mdc: sha256:cece1ef30cdf033adbbe1eb094373244331601886daa416967ab6b8f40b00dcd
-    .cursor/rules/view-navigation-and-drilldowns.mdc: sha256:89447e0f03e9bcaa1ffd3b8d7199454385c2ba53cf4e016d652e6414362c2174
-    .cursor/rules/web-push-privacy.mdc: sha256:5f5bf7f4b85a22d68b05087349cb97bce33db5d91db421992a75f1098f22d269
-  content_hash: sha256:700df95f34f73fdff1587fb5bd0d381226c5c51017cc4cec28cbf7e05813726c
+    .cursor/rules/agent-principles.mdc: sha256:d26390e3d006270b8a5277f206868a57a1186c422144abf51fbe4c85e5fa7ce3
+    .cursor/rules/authoring-project-rules.mdc: sha256:9da3ccdb68be2b95c60e7478b156f0f3bc221c1cad2fe2e509f2a3825d0b0b63
+    .cursor/rules/cli-agent-friendly.mdc: sha256:217c661d0129f68bff0ed01015f12ce6a9b041b801b88f99bc884a459b129f38
+    .cursor/rules/coding-principles.mdc: sha256:bb6d906d927aadeb22d97586f3b9ffdc122f07f7035abca5ab41ab4df3319c9b
+    .cursor/rules/communication.mdc: sha256:65a0bc01e4c4467ed2c37899c2b34f2364e6b6459424896cfa8e25205391fc6c
+    .cursor/rules/consumer-integration.mdc: sha256:ed8f4de29b44054fd49f253c8eadef482abf6c0a913237ab58f370c5e4a23673
+    .cursor/rules/context-reasoning.mdc: sha256:aa1350784a790fdb6a7c97eee1fd8ab71347d73cea84781a2a2b0921abf944e9
+    .cursor/rules/design-md-application.mdc: sha256:4a6295e2866765b67c062f0709d4c2c25d795ad5d91c07f3d59d67e14c2ce791
+    .cursor/rules/design-md.mdc: sha256:61731aa744aa8679988ca5a09339c9fc3e16b16a92b8fea10707ae5d557e1b78
+    .cursor/rules/domain-logic-first.mdc: sha256:5d150cd46787c86e36dc959216203414caed06c5bf9f79979031d506ae15863a
+    .cursor/rules/english-language.mdc: sha256:b500b40754dc2631e969fdcc4ae024841298bb2a4fb70e6bdef149c72902fff8
+    .cursor/rules/instruction-following.mdc: sha256:dfee7a87984b2f3ddc95deb46888352ad18f9e3348ec445176c7963739560094
+    .cursor/rules/integration-path-verification.mdc: sha256:1879c1fd93a6f58645b9590385e609362a47be5ceec6c5e421bed88013ad300f
+    .cursor/rules/interactive-crud-completeness.mdc: sha256:5514fba4f3551cb37340a000c4b6b18ce79b536e3ce5c07bd588122916a23fb6
+    .cursor/rules/list-catalog-ux.mdc: sha256:a3a98df45a367bb6c55d017498518a8488378f4fa69dd0b86fbf6faa1884ef56
+    .cursor/rules/mobile-web-shell.mdc: sha256:4ce512e662a1650d729f4ec95d2637cee43e782b861ed69ea8f49a9f6807771f
+    .cursor/rules/okf-knowledge-workflow.mdc: sha256:aea6865e849ba052e5e39e2b662dfefb36f18bbed4967eb803662053b6e6641f
+    .cursor/rules/okf-v0.2-application.mdc: sha256:14a832d78753996e7b95aaf4315fbf03cc04e50d21b96a41bac216b75a56af4d
+    .cursor/rules/quality-gates.mdc: sha256:997070588a3c19e37ad4f7ddde25c73bfefd4f189a2231ed3f646eb11b1d5bc1
+    .cursor/rules/secrets-and-crypto-hygiene.mdc: sha256:cd5d51fd1f44bede70ea0d3f8e93c6aa0babfb231e138ad77507de49d97c5899
+    .cursor/rules/sharing-privacy.mdc: sha256:8b8c88522dc589eed622961f1dc9e8d952d50a3aa01cd5554162e8d5503565ec
+    .cursor/rules/user-action-feedback.mdc: sha256:c547e2c75bd8804d7d9738c6f5791c41dc8208ce8f872b891c14e97c513d1fe1
+    .cursor/rules/view-navigation-and-drilldowns.mdc: sha256:12479cb8c0211484cf3db1e4b45ad85936e26633e3de71df3096b1c4e9cc32a7
+    .cursor/rules/web-push-privacy.mdc: sha256:5edead2d97b2754bfaadfe112b44fe8ee944878fae4c140de8c39857bdffbdf6
+  content_hash: sha256:c66ba57ee60922ce70d8238ba2477e48e1189438b5a46361e5af48b429224e53
+  package_targets:
+  - claude
+  - codex
+  - copilot
+  - cursor
+  - gemini
+  - opencode
+  - windsurf
   declared_license: MIT
+  carried_licenses:
+  - path: .apm/skills/accessibility-auditing/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/api-smoke-testing/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/auditing-security/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/authoring-design-md/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/authoring-project-rules/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/auto-type-checking/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/building-skills-from-patterns/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/capturing-okf-baseline/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/creating-pr/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/evaluating-harness-behavior/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/grinding-until-pass/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/harness-rules/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/harness2-improvement-proposal/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/integrating-development-harness/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/maintaining-living-project-summary/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/parallel-code-review/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/responsive-testing/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/reviewing-code/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/suggesting-skills/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/systematic-debugging/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/updating-okf-knowledge/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/validating-okf-bundle/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/verifying-in-browser/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/writing-commit-messages/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+  - path: .apm/skills/writing-tests/LICENSE
+    source: LICENSE
+    hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
 deployments:
 - kind: project-relative
   target: cursor
@@ -142,6 +335,15 @@ deployments:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
   content_hash: null
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/accessibility-auditing/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
 - kind: project-relative
   target: cursor
   value: .agents/skills/accessibility-auditing/SKILL.md
@@ -162,6 +364,15 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/api-smoke-testing/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/api-smoke-testing/SKILL.md
   runtime: null
   scope: project
@@ -180,13 +391,31 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/auditing-security/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/auditing-security/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:9dbc31c6cae8fc9a99ee82429da50f76e2e0d397f866af72c1a3bf76099a873f
+  content_hash: sha256:9e906f68e417569a08f44bdee7fd05bad2e666ad62daf5c29ccc9192fb49f915
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/auditing-security/references/post-quantum-readiness.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:4c3699b4cd858cd717e1fbd08f5e65f455f3cb78a2f22c45bafd671917aa1dfc
 - kind: project-relative
   target: cursor
   value: .agents/skills/authoring-design-md
@@ -198,13 +427,31 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/authoring-design-md/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/authoring-design-md/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:e6f555d2ecc034c6b4b66ab2e59f30006370cc1b7bdd3a72202387ef6dae531d
+  content_hash: sha256:51f705fa8d6db588c32dfba6e4c3ba779cffee21ef6f13deaf25930724b4f933
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/authoring-design-md/references/design-md-application.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:b4f27b73067edfd254dd2a3eb55a3763b37fa8b64dc98855fd73677323a83907
 - kind: project-relative
   target: cursor
   value: .agents/skills/authoring-project-rules
@@ -216,13 +463,40 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/authoring-project-rules/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/authoring-project-rules/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:bfa8e40b2763fe8a40c7e295ec505998d1315fcf9729f3ea5237b20de1b4d628
+  content_hash: sha256:f90412a23b5c1abc142ea43cc10decf00c4ebf37ecd5e68146ab43e9314623ce
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/authoring-project-rules/references/authoring-project-rules.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:537e17c5b49fc1cf820edb9fd43704e806886f772218da5c68b1765e97bca3c7
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/authoring-project-rules/references/consumer-integration.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:8b4612a032f493d6aba2e5e39fd926efe2ee577598d7eaa96e03f3bb931f0314
 - kind: project-relative
   target: cursor
   value: .agents/skills/auto-type-checking
@@ -232,6 +506,15 @@ deployments:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
   content_hash: null
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/auto-type-checking/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
 - kind: project-relative
   target: cursor
   value: .agents/skills/auto-type-checking/SKILL.md
@@ -252,13 +535,31 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/building-skills-from-patterns/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/building-skills-from-patterns/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:61ea3ab29547c5001478d031c57dfc92836cdd24a25326c57ff287740f174c1b
+  content_hash: sha256:8fc8d33d03c79ba629ba1fe50b7202051ff02bba7c18093ec75b856a82273296
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/building-skills-from-patterns/references/consumer-harness-policy.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:422d15549c0a3083bb4c2cf861ca7f8bdb14b55e709a216421a57a9258a21ba2
 - kind: project-relative
   target: cursor
   value: .agents/skills/capturing-okf-baseline
@@ -270,13 +571,31 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/capturing-okf-baseline/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/capturing-okf-baseline/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:0c08383461d047b267fb30351d5ca9ad10fff4501b4ae87e595ed8a23542abd8
+  content_hash: sha256:62e83b23641dce7ec82ced49616e84e43f4fc857c5a415549ccf617e47a8ef5c
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/capturing-okf-baseline/references/okf-bundle-operations.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:44ab4e283546dbcdf95ac7bad30a0e5c4ba42132924e032c83681b06b9fbd358
 - kind: project-relative
   target: cursor
   value: .agents/skills/creating-pr
@@ -288,6 +607,15 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/creating-pr/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/creating-pr/SKILL.md
   runtime: null
   scope: project
@@ -297,6 +625,60 @@ deployments:
   content_hash: sha256:29c42dfef5c25566f49847c62e6c9838369ff4e03e2ec84bd546a5fea35be9c9
 - kind: project-relative
   target: cursor
+  value: .agents/skills/evaluating-harness-behavior
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: null
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/evaluating-harness-behavior/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/evaluating-harness-behavior/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:c1209a31042f949c8d2a911d3149078c4534d56fbd92f3a353dbf0be8209734c
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/evaluating-harness-behavior/references/evals-readme.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:9f259fe52b55602b4bb58f394e69f3c8faa0d06b5f9d1abae1b97d974c801162
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/evaluating-harness-behavior/references/evaluating-harness-behavior.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:069e9d802ff41cb297b5f284cd03b8f19052e75329addd1c5ce5a54ca3bfbf6d
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/evaluating-harness-behavior/references/harness-evaluation.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:2def6e49dbfbd5d520c156411559d4bfeda37158eda8d04cdd048e60878eaab7
+- kind: project-relative
+  target: cursor
   value: .agents/skills/grinding-until-pass
   runtime: null
   scope: project
@@ -304,6 +686,15 @@ deployments:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
   content_hash: null
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/grinding-until-pass/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
 - kind: project-relative
   target: cursor
   value: .agents/skills/grinding-until-pass/SKILL.md
@@ -324,13 +715,76 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/harness-rules/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/harness-rules/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:938ee62500c23be4e02f22e33c59526ba898080968434e7b1c9c7cb109d30415
+  content_hash: sha256:60c908da3cf935436db2dd4ef2bed790a7c6983864cfa5505ab2653e1ecfa9b0
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/harness-rules/references/agent-engineering-skills.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:2245df943a5eea7ad57e3d35c61e2d6fd25c94a31a9aa2b0cd54134888d8a59e
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/harness-rules/references/consumer-integration.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:8b4612a032f493d6aba2e5e39fd926efe2ee577598d7eaa96e03f3bb931f0314
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/harness-rules/references/english-language.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:e2711de285ff960c012429f8ac652848ae9cea8626bb94013411c905bb2c339e
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/harness-rules/references/harness-deployment.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:77c39fa7c0daec8e16ce76065fb4fd26e1cb4a209916b05135c8f7382bbf385e
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/harness-rules/references/harness-rules-model.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:1e08d092d5c6bc172af54eef163045cb48a7926f822d587936dfe9918439c21d
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/harness-rules/references/okf-bundle-operations.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:44ab4e283546dbcdf95ac7bad30a0e5c4ba42132924e032c83681b06b9fbd358
 - kind: project-relative
   target: cursor
   value: .agents/skills/harness2-improvement-proposal
@@ -342,13 +796,49 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/harness2-improvement-proposal/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/harness2-improvement-proposal/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:3307b69518e5be7b287bfb289b4e543858125ccfdb53447dbb8df8b4e000d910
+  content_hash: sha256:e34e4c63358cb896506621194c7467c148195d6c8d144f81930d4e91c3948a20
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/harness2-improvement-proposal/references/harness-rules-model.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:1e08d092d5c6bc172af54eef163045cb48a7926f822d587936dfe9918439c21d
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/harness2-improvement-proposal/references/harness2-improvement-loop.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:2c9756d3fe50b6b25832490d751798c273ea833cec5f5fa53e044578ed66d240
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/harness2-improvement-proposal/references/harness2-improvement-proposal.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:896ca72b238503fcb21b47ab896447ca1109ebd1ed5b2d94bb6e49df08b3d8ad
 - kind: project-relative
   target: cursor
   value: .agents/skills/integrating-development-harness
@@ -360,13 +850,58 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/integrating-development-harness/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/integrating-development-harness/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:149375c3b5bc6cc5d3d2e9ecde435a66a66a2741374590489dcae8a37346be3d
+  content_hash: sha256:02c24cc5ba96dc9cd9d1089007722e3d3e18efc69b2b79ac5734df8cf2bc8dc0
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/integrating-development-harness/references/agents-directory-layout.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:5fb6e78df44b1b7b6aab15cbdacca541857e678db51f0e567cb36d9fc22165f0
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/integrating-development-harness/references/consumer-harness-policy.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:422d15549c0a3083bb4c2cf861ca7f8bdb14b55e709a216421a57a9258a21ba2
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/integrating-development-harness/references/consumer-integration.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:8b4612a032f493d6aba2e5e39fd926efe2ee577598d7eaa96e03f3bb931f0314
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/integrating-development-harness/references/harness-deployment.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:77c39fa7c0daec8e16ce76065fb4fd26e1cb4a209916b05135c8f7382bbf385e
 - kind: project-relative
   target: cursor
   value: .agents/skills/maintaining-living-project-summary
@@ -378,13 +913,31 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/maintaining-living-project-summary/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/maintaining-living-project-summary/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:e4f35b6f1845cf56681e62156345bb84ec72ba1a3925f59204bcaadf40b7d9b2
+  content_hash: sha256:b618bece64de89d67241153457af81a431454e2de9748d56e23fe036b76178b6
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/maintaining-living-project-summary/references/living-project-summary.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:46c6fcfbf504b8d8ebffa0b7a2cab1847bafd49c15c699af361e5d19c6517521
 - kind: project-relative
   target: cursor
   value: .agents/skills/parallel-code-review
@@ -394,6 +947,15 @@ deployments:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
   content_hash: null
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/parallel-code-review/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
 - kind: project-relative
   target: cursor
   value: .agents/skills/parallel-code-review/SKILL.md
@@ -414,6 +976,15 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/responsive-testing/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/responsive-testing/SKILL.md
   runtime: null
   scope: project
@@ -430,6 +1001,15 @@ deployments:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
   content_hash: null
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/reviewing-code/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
 - kind: project-relative
   target: cursor
   value: .agents/skills/reviewing-code/SKILL.md
@@ -450,13 +1030,31 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/suggesting-skills/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/suggesting-skills/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:e7fdbf482fe1ec0def0f75f81ea153d65be40c960268c4cb0a8da396c91d99a9
+  content_hash: sha256:563a03ff92ed4bb3fcfc7e801c26b0cbcd7169c63535b1edf0c00150acfb39f2
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/suggesting-skills/references/agent-engineering-skills.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:2245df943a5eea7ad57e3d35c61e2d6fd25c94a31a9aa2b0cd54134888d8a59e
 - kind: project-relative
   target: cursor
   value: .agents/skills/systematic-debugging
@@ -466,6 +1064,15 @@ deployments:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
   content_hash: null
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/systematic-debugging/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
 - kind: project-relative
   target: cursor
   value: .agents/skills/systematic-debugging/SKILL.md
@@ -486,13 +1093,31 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/updating-okf-knowledge/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/updating-okf-knowledge/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:ef96888cda092e0204b71a4b9a3e212ab9c3065a95ba06e2f465921b91b0095b
+  content_hash: sha256:127cbdff294379ad9b2598246e5da246abdd3c688388d2f924f7ec22aea8bb63
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/updating-okf-knowledge/references/okf-bundle-operations.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:44ab4e283546dbcdf95ac7bad30a0e5c4ba42132924e032c83681b06b9fbd358
 - kind: project-relative
   target: cursor
   value: .agents/skills/validating-okf-bundle
@@ -504,13 +1129,31 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/validating-okf-bundle/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/validating-okf-bundle/SKILL.md
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:607d643ad3549aed7fad47628d2fce794608814d40b5e81dee4c234f30b8e45b
+  content_hash: sha256:4860a417eba80badbff2fb7ef2ae70bc5937bcf79e3396c147311cfa272a32aa
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/validating-okf-bundle/references/okf-bundle-operations.md
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:44ab4e283546dbcdf95ac7bad30a0e5c4ba42132924e032c83681b06b9fbd358
 - kind: project-relative
   target: cursor
   value: .agents/skills/verifying-in-browser
@@ -520,6 +1163,15 @@ deployments:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
   content_hash: null
+- kind: project-relative
+  target: cursor
+  value: .agents/skills/verifying-in-browser/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
 - kind: project-relative
   target: cursor
   value: .agents/skills/verifying-in-browser/SKILL.md
@@ -540,6 +1192,15 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/writing-commit-messages/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/writing-commit-messages/SKILL.md
   runtime: null
   scope: project
@@ -558,6 +1219,15 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: cursor
+  value: .agents/skills/writing-tests/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:dcf1d3a55a13095927ba31870fdce9d6663cc9a7451d820a9f1a634142a3f30e
+- kind: project-relative
+  target: cursor
   value: .agents/skills/writing-tests/SKILL.md
   runtime: null
   scope: project
@@ -567,13 +1237,22 @@ deployments:
   content_hash: sha256:b9312668ed4ebd686553e3adb5426c05aa9580228e430631e6005c466fa10c70
 - kind: project-relative
   target: cursor
+  value: .cursor/rules/agent-principles.mdc
+  runtime: null
+  scope: project
+  owners:
+  - bigal42/development-harness
+  active_owner: bigal42/development-harness
+  content_hash: sha256:d26390e3d006270b8a5277f206868a57a1186c422144abf51fbe4c85e5fa7ce3
+- kind: project-relative
+  target: cursor
   value: .cursor/rules/authoring-project-rules.mdc
   runtime: null
   scope: project
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:44ce27a0e0a4aea4770eea569760d41a5fba0d0ecb089685a1f4265507eaba19
+  content_hash: sha256:9da3ccdb68be2b95c60e7478b156f0f3bc221c1cad2fe2e509f2a3825d0b0b63
 - kind: project-relative
   target: cursor
   value: .cursor/rules/cli-agent-friendly.mdc
@@ -582,7 +1261,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:71e4db00ce35c7bc64a1fff235d60586167e29e00b24c755bb901482728fc430
+  content_hash: sha256:217c661d0129f68bff0ed01015f12ce6a9b041b801b88f99bc884a459b129f38
 - kind: project-relative
   target: cursor
   value: .cursor/rules/coding-principles.mdc
@@ -591,7 +1270,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:aab4366e95e455f1613406a3ea8a473d8d8a766ed7dbf5c55043b3262976401b
+  content_hash: sha256:bb6d906d927aadeb22d97586f3b9ffdc122f07f7035abca5ab41ab4df3319c9b
 - kind: project-relative
   target: cursor
   value: .cursor/rules/communication.mdc
@@ -600,7 +1279,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:74918c491fb7821835eaa6564bf858c05a5b1b72564e3c03ce0080c5ea84aed2
+  content_hash: sha256:65a0bc01e4c4467ed2c37899c2b34f2364e6b6459424896cfa8e25205391fc6c
 - kind: project-relative
   target: cursor
   value: .cursor/rules/consumer-integration.mdc
@@ -609,7 +1288,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:28fc9abbc10ae4cdc2fed439d2acbdfb7f49403c5c70492a9e1c71dc14c1f681
+  content_hash: sha256:ed8f4de29b44054fd49f253c8eadef482abf6c0a913237ab58f370c5e4a23673
 - kind: project-relative
   target: cursor
   value: .cursor/rules/context-reasoning.mdc
@@ -618,7 +1297,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:046ff66aee22e08591b40af154fc9b624517dde962339cda3355e021b2bb6cf0
+  content_hash: sha256:aa1350784a790fdb6a7c97eee1fd8ab71347d73cea84781a2a2b0921abf944e9
 - kind: project-relative
   target: cursor
   value: .cursor/rules/design-md-application.mdc
@@ -627,7 +1306,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:86f7d34df2f1445b17f71c17835800bc498be4cd3cbf6df198e9f82cd9c3e72a
+  content_hash: sha256:4a6295e2866765b67c062f0709d4c2c25d795ad5d91c07f3d59d67e14c2ce791
 - kind: project-relative
   target: cursor
   value: .cursor/rules/design-md.mdc
@@ -636,7 +1315,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:70d88521efb6907add7f3051472d9beda3c34df82aaa4fec49c85d25339a4014
+  content_hash: sha256:61731aa744aa8679988ca5a09339c9fc3e16b16a92b8fea10707ae5d557e1b78
 - kind: project-relative
   target: cursor
   value: .cursor/rules/domain-logic-first.mdc
@@ -645,7 +1324,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:08a8f70f92935cbdedaafed20c5f17c926ac21dae763ce292738a445a8f66785
+  content_hash: sha256:5d150cd46787c86e36dc959216203414caed06c5bf9f79979031d506ae15863a
 - kind: project-relative
   target: cursor
   value: .cursor/rules/english-language.mdc
@@ -654,7 +1333,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:bac917f3fe53afdfed56004a4d288f732cb5a1b448c62c240c40fdb6850a1391
+  content_hash: sha256:b500b40754dc2631e969fdcc4ae024841298bb2a4fb70e6bdef149c72902fff8
 - kind: project-relative
   target: cursor
   value: .cursor/rules/instruction-following.mdc
@@ -663,7 +1342,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:0e0d655befbb86708ebda03ddd45cec50b63f7478ce49f06fb29a03327ed3771
+  content_hash: sha256:dfee7a87984b2f3ddc95deb46888352ad18f9e3348ec445176c7963739560094
 - kind: project-relative
   target: cursor
   value: .cursor/rules/integration-path-verification.mdc
@@ -672,7 +1351,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:6b50d4b9fe21f1ba219d32f3a98bf24554424caef1fe5fc8099deed67b8236eb
+  content_hash: sha256:1879c1fd93a6f58645b9590385e609362a47be5ceec6c5e421bed88013ad300f
 - kind: project-relative
   target: cursor
   value: .cursor/rules/interactive-crud-completeness.mdc
@@ -681,7 +1360,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:27d244f5788ffa9fc53a280758bc64762e495e15c26c6447f40184bf0d5007cd
+  content_hash: sha256:5514fba4f3551cb37340a000c4b6b18ce79b536e3ce5c07bd588122916a23fb6
 - kind: project-relative
   target: cursor
   value: .cursor/rules/list-catalog-ux.mdc
@@ -690,7 +1369,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:7ff9c24e2ef3afb22013feb8c0111e9629b24c2c41cf67ca04dac0f438970496
+  content_hash: sha256:a3a98df45a367bb6c55d017498518a8488378f4fa69dd0b86fbf6faa1884ef56
 - kind: project-relative
   target: cursor
   value: .cursor/rules/mobile-web-shell.mdc
@@ -699,7 +1378,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:dcb38b47ecae567b599aa0a071bba29891e286d5f7c995cc8706495f7f41a940
+  content_hash: sha256:4ce512e662a1650d729f4ec95d2637cee43e782b861ed69ea8f49a9f6807771f
 - kind: project-relative
   target: cursor
   value: .cursor/rules/okf-knowledge-workflow.mdc
@@ -708,7 +1387,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:2d10e17a88bd33e2896568b1427d07735439388c85aad3bc0606960dc0edd6a0
+  content_hash: sha256:aea6865e849ba052e5e39e2b662dfefb36f18bbed4967eb803662053b6e6641f
 - kind: project-relative
   target: cursor
   value: .cursor/rules/okf-v0.2-application.mdc
@@ -717,7 +1396,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:8f54afdf3a0b6ee8242299ab39f1d947b711a8547f60c220fb7d40118fabeed0
+  content_hash: sha256:14a832d78753996e7b95aaf4315fbf03cc04e50d21b96a41bac216b75a56af4d
 - kind: project-relative
   target: cursor
   value: .cursor/rules/quality-gates.mdc
@@ -726,7 +1405,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:6f0507a05a27961ce36401d69218140a1919777056c5ea186c160c7a262be6a1
+  content_hash: sha256:997070588a3c19e37ad4f7ddde25c73bfefd4f189a2231ed3f646eb11b1d5bc1
 - kind: project-relative
   target: cursor
   value: .cursor/rules/secrets-and-crypto-hygiene.mdc
@@ -735,7 +1414,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:dd8b8d778c1645d5805af24ba61f48813ad6c4e9b3c7f28f63f23de4090788e2
+  content_hash: sha256:cd5d51fd1f44bede70ea0d3f8e93c6aa0babfb231e138ad77507de49d97c5899
 - kind: project-relative
   target: cursor
   value: .cursor/rules/sharing-privacy.mdc
@@ -744,7 +1423,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:82219e294a6d6a0ebda189e32845547f7f9271c68dd10b16a32a0d1135b01aa1
+  content_hash: sha256:8b8c88522dc589eed622961f1dc9e8d952d50a3aa01cd5554162e8d5503565ec
 - kind: project-relative
   target: cursor
   value: .cursor/rules/user-action-feedback.mdc
@@ -753,7 +1432,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:cece1ef30cdf033adbbe1eb094373244331601886daa416967ab6b8f40b00dcd
+  content_hash: sha256:c547e2c75bd8804d7d9738c6f5791c41dc8208ce8f872b891c14e97c513d1fe1
 - kind: project-relative
   target: cursor
   value: .cursor/rules/view-navigation-and-drilldowns.mdc
@@ -762,7 +1441,7 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:89447e0f03e9bcaa1ffd3b8d7199454385c2ba53cf4e016d652e6414362c2174
+  content_hash: sha256:12479cb8c0211484cf3db1e4b45ad85936e26633e3de71df3096b1c4e9cc32a7
 - kind: project-relative
   target: cursor
   value: .cursor/rules/web-push-privacy.mdc
@@ -771,4 +1450,4 @@ deployments:
   owners:
   - bigal42/development-harness
   active_owner: bigal42/development-harness
-  content_hash: sha256:5f5bf7f4b85a22d68b05087349cb97bce33db5d91db421992a75f1098f22d269
+  content_hash: sha256:5edead2d97b2754bfaadfe112b44fe8ee944878fae4c140de8c39857bdffbdf6
